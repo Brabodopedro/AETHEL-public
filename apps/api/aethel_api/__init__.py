@@ -1,0 +1,1 @@
+"""AETHEL API package."""

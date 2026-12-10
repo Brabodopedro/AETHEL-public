@@ -1,0 +1,1 @@
+"""AETHEL worker package placeholder."""
